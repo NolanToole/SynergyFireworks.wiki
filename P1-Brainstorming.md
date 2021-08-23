@@ -12,11 +12,11 @@
 
 **Group Email Password**: asdf456
  
-### Applicants (hiring)
+### Applicants (hiring) Nolan will take this page
 
 TODO: *Join our team page (we pay minimum wage ;) )
 
-### Inventory
+### Inventory Lisa will work on this page
 
 TODO: *create page to view most popular Items
 
@@ -24,7 +24,7 @@ TODO: *create page to view most popular Items
 
 TODO: *page for supplier to update inventory
 
-### Task__c
+### Task__c Emanuel will work on this page
 
 TODO: *Replace this with standard task
 *Task Assignment Page to assign to employees
@@ -40,7 +40,7 @@ TODO: *Customer order page --> Payment page
 TODO: *Replace this??
 
 
-### Account
+### Account - John Will be doing this one
 
    TODO: *Incorporate into custom objects??
 * Loyalty points
