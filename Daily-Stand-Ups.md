@@ -59,7 +59,7 @@ Some of us made changes to our projects and brainstorming for part 3. We worked 
 
 8/25: Stuck on how to transfer everything needed from one org to another for everyone to be able to work on creating their visualforce pages. All of us have an idea for what we are creating for each individual page.  
 
-8/26:
+8/26: Made progress on deploying to everyone's org, started on making some of the required pages. 
 
 8/27:
 
