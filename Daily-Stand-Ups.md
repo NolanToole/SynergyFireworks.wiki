@@ -61,5 +61,5 @@ Some of us made changes to our projects and brainstorming for part 3. We worked 
 
 8/26: Made progress on deploying to everyone's org, started on making some of the required pages. 
 
-8/27:
+8/27: Everyone has deployed from the original to their own org, working on getting everything set up as well as starting to make the VF pages.
 
