@@ -68,7 +68,7 @@ Some of us made changes to our projects and brainstorming for part 3. We worked 
 
 8/30: A lot of work done on getting our VisualForce pages to be completed. Cloud site has also been started. 
 
-8/31:
+8/31: Pretty much done with all the visualforce pages, last things needed are to make a style sheet for all of them and include them in the cloud site. 
 
 9/1:
 
