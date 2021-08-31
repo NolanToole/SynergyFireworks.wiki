@@ -63,3 +63,16 @@ Some of us made changes to our projects and brainstorming for part 3. We worked 
 
 8/27: Everyone has deployed from the original to their own org, working on getting everything set up as well as starting to make the VF pages.
 
+
+### Week 6
+
+8/30: A lot of work done on getting our VisualForce pages to be completed. Cloud site has also been started. 
+
+8/31:
+
+9/1:
+
+9/2:
+
+9/3:
+
