@@ -72,7 +72,7 @@ Some of us made changes to our projects and brainstorming for part 3. We worked 
 
 9/1:
 
-9/2:
+9/2: Started preparing for another group to take over this project, ran into many a problem with trying to deploy to an org. 
 
 9/3:
 
