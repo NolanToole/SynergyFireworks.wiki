@@ -76,3 +76,16 @@ Some of us made changes to our projects and brainstorming for part 3. We worked 
 
 9/3:
 
+
+### Week 7
+
+9/6: Labor day, no meeting 
+
+9/7: 
+
+9/8:
+
+9/9: 
+
+9/10:
+
